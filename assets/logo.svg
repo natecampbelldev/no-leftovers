@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+<defs>
+<ellipse id="ends" rx="20" ry="15" fill="beige"/>
+<radialGradient id="center">
+    <stop offset="40%" stop-color="#ee0909" />
+    <stop offset="80%" stop-color="#9d0606" />
+</radialGradient>
+</defs>
+<ellipse rx="140" ry="90" cy="100" cx="150" stroke-width="10" stroke="#975a13" fill="url(#center)"/>
+<rect width="220" height="30" fill="beige" x="40" y="85" ry="30"/>
+<use href="#ends" x="40" y="85"/>
+<use href="#ends" x="40" y="115"/>
+<use href="#ends" x="260" y="85"/>
+<use href="#ends" x="260" y="115"/>
+<text font-family="cursive" font-weight="800" font-size="27" y="110" x="62" fill="#975a13" font-style="italic"> 
+No Leftovers
+</text>
+</svg>

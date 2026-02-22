@@ -1,0 +1,159 @@
+/* css reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* global variables */
+:root {
+  --brown: #975a13;
+  --red: #ee0909;
+  --dark-red: #9d0606;
+  --beige: #f5f5dc;
+  --black: #1d1d1d;
+
+  --pad: 1rem;
+}
+/* the majority of divs, but not the logo or the form buttons */
+div:not(#logo, :has(button)) {
+  max-width: 25rem;
+  margin: auto;
+}
+/* all imgs */
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 2rem;
+}
+/* everyone gets the font */
+body {
+  font-family: cursive;
+}
+/* all buttons */
+button {
+  display: block;
+  width: 50%;
+  padding: var(--pad);
+  /* don't follow the body, I find this odd */
+  font-family: cursive;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border-style: none;
+  border-radius: 1rem;
+  box-shadow: 0px 2px 3px var(--black);
+}
+/* svgs like to be big */
+#logo {
+  max-width: 20rem;
+  margin: auto;
+}
+/* just the page header */
+header:not(#title) {
+  background-color: var(--beige);
+  padding-bottom: var(--pad);
+  border-bottom: solid var(--brown);
+}
+/* the only h1 */
+h1 {
+  text-align: center;
+  color: var(--red);
+}
+/* flex to place buttons on the sides */
+main {
+  display: flex;
+  align-items: center;
+}
+/* recipe bigger than buttons */
+article {
+    flex: 3;
+  background-color: var(--beige);
+  border: solid var(--brown);
+  padding: var(--pad);
+}
+/* ingredients & instructions */
+h2 {
+  color: var(--red);
+  text-align: center;
+}
+/* no bullet-points, and columns look nice in full-screen */
+ul {
+  list-style: none;
+  columns: 2;
+}
+/* keep the numbers inside the borders */
+ol {
+  padding-left: 2rem;
+}
+/* change the style of the numbers */
+ol > li::marker {
+  font-weight: 600;
+  color: var(--dark-red);
+}
+/* next & back buttons */
+a {
+  color: var(--beige);
+  font-size: 2rem;
+  padding: var(--pad) 1.5rem;
+  background-color: var(--brown);
+  border-radius: 50%;
+}
+/* stat box */
+#stats {
+  background-color: var(--dark-red);
+  color: var(--beige);
+  padding: var(--pad);
+  width: 50%;
+}
+/* leave a comment button */
+#addComment {
+  background-color: var(--beige);
+  color: var(--dark-red);
+  margin: 1rem auto;
+}
+/* dialog */
+dialog {
+  margin: auto;
+  width: 60%;
+  padding: var(--pad);
+  border: solid var(--brown);
+  background-color: var(--dark-red);
+}
+/* inside dialog */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+/* form buttons */
+div:has(button) {
+  display: flex;
+  gap: 25%;
+}
+/* submit */
+#submit {
+  background-color: var(--brown);
+  color: var(--beige);
+}
+/* cancel */
+#negative {
+  background-color: var(--red);
+  color: var(--beige);
+  font-weight: 700;
+  margin-left: auto;
+}
+/* comments */
+h3 {
+  color: var(--dark-red);
+}
+/* comment section */
+footer {
+  background-color: var(--beige);
+  border-top: solid var(--brown);
+}
+/* only media query needed */
+@media (max-width: 550px) {
+    /* columns get messy under 550 */
+  ul {
+    columns: 1;
+  }
+}

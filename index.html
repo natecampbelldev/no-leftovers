@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- silly name -->
+    <title>No Leftovers</title>
+    <!-- css attachment -->
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- page header -->
+    <header>
+      <!-- logo -->
+      <div id="logo">
+        <!-- custom svg in assets -->
+        <img src="./assets/logo.svg" alt="No Leftovers company logo" />
+      </div>
+      <!-- daily recipe -->
+      <h1><span id="day">Today's</span> Recipe</h1>
+    </header>
+    <!-- main flex -->
+    <main>
+      <!-- back button -->
+      <div>
+        <a>⟪</a>
+      </div>
+      <!-- recipe display -->
+      <article>
+        <!-- recipe header -->
+        <header id="title">
+          <h2></h2>
+          <!-- picture frame -->
+          <div>
+            <img src="" alt="" />
+          </div>
+        </header>
+        <!-- stat box -->
+        <div id="stats">
+          <p>Prep Time: <span class="stat"></span></p>
+          <p>Cook Time: <span class="stat"></span></p>
+          <p>Total: <span class="stat"></span></p>
+        </div>
+        <!-- ingredient list -->
+        <h3>Ingredients:</h3>
+        <ul></ul>
+        <!-- instruction list -->
+        <h3>Instructions:</h3>
+        <ol></ol>
+      </article>
+      <!-- next button -->
+      <div>
+        <a id="tomorrow">⟫</a>
+      </div>
+    </main>
+    <!-- leave a comment button -->
+    <button id="addComment">Leave a comment</button>
+    <!-- form in a dialog -->
+    <dialog>
+      <form action="">
+        <!-- placeholders are better than labels in small forms -->
+        <textarea
+          name="note"
+          cols="30"
+          rows="30"
+          placeholder="Add your comment here"
+          required
+        ></textarea>
+        <input
+          type="email"
+          name="email"
+          required
+          placeholder="example@email.com"
+        />
+        <!-- form button flex -->
+        <div>
+          <button type="submit" id="submit">Submit</button>
+          <button type="button" id="negative">Cancel</button>
+        </div>
+      </form>
+    </dialog>
+    <!-- comment section -->
+    <footer>
+      <h3>Comments</h3>
+      <aside id="comments"></aside>
+    </footer>
+    <!-- js attachment -->
+    <script src="./app.js"></script>
+  </body>
+</html>
